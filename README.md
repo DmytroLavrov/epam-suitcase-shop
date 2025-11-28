@@ -9,6 +9,12 @@ A fully responsive multi-page e-commerce platform replicating the provided Figma
 
 ---
 
+## 🌐 Live Demo
+
+Check out the deployed project here: [epam-suitcase-shop.vercel.app](https://epam-suitcase-shop.vercel.app)
+
+---
+
 ## 📌 Getting Started
 
 Follow these instructions to set up and run the project locally.
